@@ -92,3 +92,13 @@ section {
     color: #666;
     line-height: 1.4;
 }
+
+/* 5. Footer pie de mi pagina de Go_mor */
+footer {
+    background-color: #00324d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
