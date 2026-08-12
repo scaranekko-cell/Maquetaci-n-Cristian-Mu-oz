@@ -1,0 +1,48 @@
+/* Estructura general de mi pagina de Go_mor */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 2. Header parte superior de mi pagina Go_mor */
+header {
+    background-color: #00324d;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .logo img {
+    height: 45px;
+    width: auto;
+    display: block;
+}
+
+header .login a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    background-color: #39a900;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+header .login a:hover {
+    background-color: #2e8800;
+}
